@@ -1,5 +1,5 @@
 ---
-title: "Quest Desinger"
+title: "Quest Designer"
 date: 2026-09-09
 draft: true
 description: ""
