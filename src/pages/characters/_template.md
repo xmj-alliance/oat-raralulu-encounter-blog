@@ -7,7 +7,7 @@ tags: ["Character", "______universe_______"]
 layout: /src/layouts/MarkdownPostLayout.astro
 ---
 
-# ____________________
+# Character
 
 - Character Name: ____________________
 - Nickname: ____________________
