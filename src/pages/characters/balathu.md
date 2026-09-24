@@ -47,17 +47,17 @@ Refers to himself by name, never “I”.
 Goes silent before violence.
 ]
 Skills=[
-"Monstrous strength-can crush objects with bare hands or his gigantic flanged mace",
-"Savage endurance-Feels pain late and ignores it longer; can fight through wounds that would drop ordinary men",
-"Bestial combat instinct-perfect animal timing, reads movement the way a predator reads fleeing prey",
-"Fatal Bites-His signature finish-off execution"
+"Monstrous strength - can crush objects with bare hands or his gigantic flanged mace",
+"Savage endurance - Feels pain late and ignores it longer; can fight through wounds that would drop ordinary men",
+"Bestial combat instinct - perfect animal timing, reads movement the way a predator reads fleeing prey",
+"Fatal Bites - His signature finish-off execution"
 ]
 Weaknesses=[
-"Cognitive Deficit-cannot read, write, or understand strategy. He follows orders literally and cannot adapt to changing plans on the fly",
-"Rage blackout-Certain conditions can trigger a 'blind rage' that makes him attack allies as well as enemies",
-"No foresight-He never plans, never prepares, never considers consequences.",
-"Naivete-He can be manipulated by anyone who feeds him. He has followed false orders, walked into obvious traps, and given away strategic positions because a stranger rewarded him.",
-"Attachment to confinement-an enemy who simply locks a door may render him docile, or an enemy who opens every door may make him anxious and erratic"
+"Cognitive Deficit - cannot read, write. Cannot understand strategy. He follows orders literally and cannot adapt to changing plans on the fly",
+"Rage blackout - Certain conditions can trigger a 'blind rage' that makes him attack allies as well as enemies",
+"No foresight - He never plans, never prepares, never considers consequences.",
+"Naivete - He can be manipulated by anyone who rewarded him.",
+"Attachment to confinement - an enemy who simply locks a door may render him docile, or who opens every door may make him anxious and erratic"
 ]
 Background=[
 "Once a slave in ancient Rome, ordinary in strength, sold into the arena, slowly transformed into a beast by unknown means",
